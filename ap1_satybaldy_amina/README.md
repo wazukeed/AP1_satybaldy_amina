@@ -2,7 +2,7 @@
 
 Name: Satybaldy Amina
 Group: SE-2517
-Repository: 
+Repository: https://github.com/wazukeed/AP1_satybaldy_amina
 
 ## How to run
 
