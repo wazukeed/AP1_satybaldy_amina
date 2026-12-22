@@ -2,7 +2,7 @@
 
 Name: Satybaldy Amina
 Group: SE-2517
-Repository: [Your GitHub repository link]
+Repository: 
 
 ## How to run
 
